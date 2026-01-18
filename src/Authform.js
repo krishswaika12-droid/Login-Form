@@ -31,9 +31,9 @@ export default function Authform() {
                         <h2>Login Form</h2>
                         <input type="email" placeholder="Email Adress"></input>
                         <input type="password" placeholder="Password"></input>
-                        <a href="#">Forgot password?</a>
+                        <a href="/">Forgot password?</a>
                         <button>Login</button>
-                        <p>Not a member?<a href="#" onClick={() => setIsLogin(false)}>Signup now</a></p>
+                        <p>Not a member?<a href="/" onClick={() => setIsLogin(false)}>Signup now</a></p>
 
                     </div>
                 </> : <>
